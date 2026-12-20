@@ -1,0 +1,13 @@
+{
+  "id": "028-project-thumbnail",
+  "date": "2026-11-18",
+  "question": "Can a small project thumbnail communicate the painted pop-up theater, its cast and the wonder of the room joining the story?",
+  "deliverable": "One landscape 3:2 project thumbnail saved in /Users/manu/Downloads, labelled Foldtales.",
+  "method": "Built-in image_gen, using the existing book render and chapter opening as references. Promotional illustration, not a headset capture.",
+  "references": ["client/public/web/renders/book-on-table.webp", "docs/plans/evidence/2026-11-17-book-polish/after-ch1-opening.jpg"],
+  "selection_criteria": ["Readable title at small sizes", "Recognizable Pip, Wick and Moth", "Layered painted paper book visibly on a table", "Warm lamp gold and night navy, consistent with design-language.md", "No interface overlays or fabricated headset capture"],
+  "reuse": "Devpost project cover and promotional key art; existing game assets remain unchanged.",
+  "credit_cap": 0,
+  "credit_cap_scope": "No Runway or locally configured paid API calls. One built-in image generation.",
+  "max_generations": 1
+}
